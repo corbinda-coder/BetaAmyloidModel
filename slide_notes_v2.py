@@ -1,4 +1,4 @@
-"""Speaker notes for Amyloid_Model_v2.pptx, one entry per slide (slide 1 first).
+"""Speaker notes for Amyloid_Model_v2.pptx: a read-aloud SCRIPT plus detailed BACKGROUND per slide.
 
 Written for presenting to a class where many listeners have little background in
 Alzheimer's biology or modelling: each note says what is on the slide, explains
@@ -8,7 +8,7 @@ Used by make_slides_v2.py (when building the deck) and apply_notes_v2.py (to
 update the notes in an existing, hand-edited deck without rebuilding it).
 """
 
-NOTES = [
+BACKGROUND = [
 # ------------------------------------------------------------------ 1. title
 """WHAT'S ON THIS SLIDE
 The title of the project, our names, and (on the right) a small preview of the mechanistic diagram that we walk through on slide 4.
@@ -410,4 +410,15 @@ WHAT EACH ONE WAS USED FOR
 The full list, with DOIs, is in parameter_sources_v2.py in the GitHub repository.""",
 ]
 
-assert len(NOTES) == 15, len(NOTES)
+assert len(BACKGROUND) == 15, len(BACKGROUND)
+
+# What goes into PowerPoint: the read-aloud script (slide_scripts_v2.py) first,
+# then the detailed background above for reference.
+from slide_scripts_v2 import SCRIPTS
+
+DIVIDER = '──────────────────────────────'
+NOTES = [
+    'SCRIPT (read aloud)\n\n' + script.strip()
+    + '\n\n' + DIVIDER + '\nBACKGROUND (for reference, not to read aloud)\n\n' + background.strip()
+    for script, background in zip(SCRIPTS, BACKGROUND)
+]
