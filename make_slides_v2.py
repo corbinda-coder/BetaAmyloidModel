@@ -14,7 +14,7 @@ from pptx.enum.chart import XL_CHART_TYPE, XL_LEGEND_POSITION, XL_LABEL_POSITION
 from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(HERE, 'Amyloid_Model_v2.pptx')
+OUT = os.environ.get('SLIDES_OUT', os.path.join(HERE, 'Amyloid_Model_v2.pptx'))
 
 NAVY = RGBColor(0x14, 0x21, 0x3D)
 GOLD = RGBColor(0xE9, 0xA2, 0x3B)
@@ -187,7 +187,8 @@ bg(s, NAVY)
 text(s, 0.8, 0.9, 7.4, 0.4, 'BMEG 4700V/5700V  ·  Intro to Computational & Systems Biology', size=14,
      color=GOLD, bold=True)
 text(s, 0.8, 1.45, 7.2, 1.9, 'From amyloid to neuron loss', size=44, font=HEAD, bold=True, color=WHITE)
-text(s, 0.8, 3.35, 7.0, 1.2, 'A calibrated rule-based model of Alzheimer’s disease across the lifespan',
+text(s, 0.8, 3.35, 7.0, 1.2, ['A calibrated rule-based model of Alzheimer’s disease across the lifespan',
+                              'Corbin Danos, Dason Stieg'],
      size=24, font=HEAD, color=ICE)
 text(s, 0.8, 4.75, 7.0, 1.2,
      ['PySB + BioNetGen  ·  human SILK, PET and neuropathology data  ·  PyDREAM ensembles  ·  '
@@ -231,7 +232,7 @@ s = content_slide('Amyloid builds up silently for decades before neurons are los
                         'measures Abeta production and clearance directly in people. Clearance slows with '
                         'age, and PET shows plaque rising over about two decades. Only some people become '
                         'amyloid-positive at all. The three questions on the right are what the model is for.')
-cards = [('0.147 h⁻¹', 'Aβ42 turnover in young adults, measured by SILK [19]'),
+cards = [('0.147 h⁻¹', 'Aβ42 turnover rate in young adults, measured by SILK [19]'),
          ('−60%', 'Fall in Aβ turnover from age 30 to 80 [3]'),
          ('≈19 yr', 'From amyloid positivity to the PET plateau (AIBL) [21]'),
          ('44%', 'Cognitively normal 90-year-olds who are amyloid-positive [23]')]
@@ -548,6 +549,12 @@ refs = [
 text(s, 0.6, 1.5, 12.1, 5.2, refs, size=12, color=INK, space_after=7)
 text(s, 0.6, 6.7, 12.1, 0.3, 'Numbering follows the model’s full source list (24 references, all DOI-checked).',
      size=10, color=MUTED)
+
+# detailed speaker notes (slide_notes_v2.py) replace the short notes set above
+from slide_notes_v2 import NOTES
+assert len(NOTES) == len(prs.slides)
+for slide, note in zip(prs.slides, NOTES):
+    slide.notes_slide.notes_text_frame.text = note.strip()
 
 prs.save(OUT)
 print(f'saved {OUT} ({len(prs.slides)} slides)')
