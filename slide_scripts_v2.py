@@ -2,7 +2,8 @@
 
 Plain spoken language for a class audience with little background, written to be
 read straight through (no stage cues). Combined with the detailed background
-notes in slide_notes_v2.py.
+notes in slide_notes_v2.py. Includes the presenters' own edits to slides 9, 10,
+11, 14 and 15 (made in PowerPoint, synced back here).
 """
 
 SCRIPTS = [
@@ -93,15 +94,15 @@ So in our model, A-beta sets the clock, and inflammation only makes things a bit
 
 We took 200 of our parameter sets, ran each person untreated up to a chosen age, and then switched the treatment on for the rest of their life.
 
-In graph A, across the bottom is the age treatment starts, and up the side is how many years it delays neuron loss. Started at 40, the antibody delays it by about 16 years. Started at 65, only about 4. By 70, it does nothing.
+In graph A, across the bottom is the age treatment start point, and up the side is how many years it delays neuron loss. Started at 40, the antibody delays it by about 16 years. Started at 65, only about 4. By 70, it does nothing.
 
 In graph B, we line everyone up by the age they became amyloid-positive. For everyone, the benefit disappears about 5 years after that point.
 
-Graph C shows one person. The earlier the antibody starts, the further their curve moves to the right. But it delays neuron loss, it doesn't prevent it.
+Graph C shows one person. The earlier the antibody starts, the further their curve moves to the right. However, it only delays neuron loss, it doesn't prevent it.
 
 One more detail: before about age 63, the antibody works best, because clearing plaque early removes the seeds for new clumps. After that, reducing production works slightly better.
 
-The take-away is that when you treat matters more than which drug you use. That's the logic behind testing these drugs in people before they have any symptoms.""",
+The key take-away is that WHEN you do treatment is more important than WHICH drug you use. That's the logic behind testing these drugs in people before they have any symptoms.""",
 
 # 10. SSA
 """Our next question was: why do only some people become amyloid-positive? First, we tested whether it's just chance.
@@ -112,7 +113,7 @@ Graph A is a tiny volume, smaller than a single neuron. The runs spread out a li
 
 Graph B is a slightly bigger volume, and the runs are almost identical.
 
-Graph C shows the randomness shrinking as the volume grows, exactly the way theory predicts. If we extend it to the size of one pixel on a PET scan, the difference between runs is about an hour.
+Graph C shows the randomness shrinking as the volume grows, which is exactly what the theory predicts. If we extend it to the size of one pixel on a PET scan, the difference between runs is about an hour.
 
 So chance changes when it happens by a tiny amount, but never whether it happens. The real answer has to be differences between people.""",
 
@@ -123,7 +124,7 @@ We fitted how much people differ to a large study showing that 10 percent of peo
 
 In graph B, each line is one person. Some cross the line in their 40s, some in their 80s, and the grey ones never do.
 
-Graph C shows why. Across is how fast you make A-beta, and up is how fast you clear it. Above the black line, you never become positive. It's the balance that matters: making a lot of A-beta is fine if you also clear it fast.
+Graph C shows why. The X-axis is how fast you make A-beta, and the Y-axis is how fast you clear it. Above the black line, you never become positive. It's the balance that matters: making a lot of A-beta is fine as long as your body can clear it fast.
 
 The catch is that, to match the data, people have to differ by about 77 percent. That would mean young adults' A-beta levels vary almost 50-fold, which is probably far too much. So something else must also differ between people, and the best-known candidate is genetics.""",
 
@@ -162,12 +163,10 @@ Two: earlier is better. Treating at 40 buys about 16 years, at 65 about 4, and a
 
 Three: whether someone gets plaque isn't down to chance. It comes from real differences between people, and genetics like APOE only explains part of it.
 
-And four: the model tells us what to measure next: how concentrated A-beta really is in the brain, how fast neurons are lost in typical Alzheimer's, and how A-beta clearance differs between genotypes.
-
-All of our code and figures are on GitHub at the link shown. Thank you, and we're happy to take any questions.""",
+And four: the model tells us what to measure next: how concentrated A-beta really is in the brain, how fast neurons are lost in typical Alzheimer's, and how A-beta clearance differs between genotypes.""",
 
 # 15. references
-"""These are the studies we cited during the talk. The numbers match the brackets on each slide, and the full list is in our code on GitHub.""",
+"""Here are our references, thank you!""",
 ]
 
 assert len(SCRIPTS) == 15, len(SCRIPTS)
