@@ -1,0 +1,33 @@
+5 chains x 3000 iterations; posterior pool 7500; simulating 300 samples
+
+Posterior parameters (median, 95% CI):
+  f_enrich  5102  [3851, 6593]   (1.7-fold range)
+  k_grow    3.538e-05  [2.295e-05, 4.815e-05]   (2.1-fold range)
+  P_scale   1807  [1415, 2304]   (1.6-fold range)
+  k_die     0.0002716  [0.0001561, 0.0004995]   (3.2-fold range)
+
+Posterior correlation (log10):
+            f_enrich    k_grow   P_scale     k_die
+  f_enrich      1.00     -0.68      0.48     -0.83
+  k_grow       -0.68      1.00     -0.06      0.71
+  P_scale       0.48     -0.06      1.00     -0.54
+  k_die        -0.83      0.71     -0.54      1.00
+
+Predicted readouts (median, 95% CI):
+  age amyloid+ (SUVR 1.5)      65.09  [61.35, 68.80]   (0% not reached)
+  age at 50% neuron loss       70.93  [65.34, 75.60]   (0% not reached)
+  SUVR at 90                    2.38  [2.15, 2.68]   (0% not reached)
+  neuron loss at 90             0.85  [0.76, 0.93]   (0% not reached)
+
+Treatment started at 65: delay of 50% neuron loss (yr; median, 95% CI):
+  Anti-amyloid antibody (plaque clearance ×10)        +4.1  [+0.0, +8.8]
+  BACE inhibitor (production −30%)                    +4.5  [+0.3, +7.5]
+  Anti-inflammatory (cytokine secretion −70%)         +0.7  [+0.0, +1.2]
+
+Why the spread: correlation of each delay with (untreated age at 50% loss − 65):
+  Anti-amyloid antibody (plaque clearance ×10)       r = +0.97
+  BACE inhibitor (production −30%)                   r = +0.99
+  Anti-inflammatory (cytokine secretion −70%)        r = +0.99
+  samples already at 50% loss by 66: 4%
+
+saved C:\Users\corbi\PycharmProjects\BetaAmyloidModel\ensemble_v2.png
