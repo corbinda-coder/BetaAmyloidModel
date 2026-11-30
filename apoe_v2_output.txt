@@ -1,0 +1,45 @@
+Fit (7 targets, 4 parameters): chi2 = 26.73 on 3 degrees of freedom
+  mu = 0.951 (e3/e3 median clearance x2.59 vs reference individual)
+  sigma = 0.534  -> within-genotype CV ≈ 57%   (without APOE: ≈77%)
+  per e2 allele: clearance x1.69;   per e4 allele: clearance x0.41
+
+Targets:
+  overall amyloid+ at 50: model 9.4%  Jansen 10% [8%, 13%]
+  overall amyloid+ at 90: model 44.8%  Jansen 44% [37%, 51%]
+  ε2/ε2: 15% positive at   nan   (no target)
+  ε2/ε3: 15% positive at  89.0   Jansen ~95
+  ε2/ε4: 15% positive at  56.8   Jansen ~50
+  ε3/ε3: 15% positive at  69.1   Jansen ~65
+  ε3/ε4: 15% positive at  44.2   Jansen ~55
+  ε4/ε4: 15% positive at  35.3   Jansen ~40
+  chi2 contributions: overall 50 0.2, overall 90 0.1, ε2/ε3 4.0, ε2/ε4 5.2, ε3/ε3 1.9, ε3/ε4 12.9, ε4/ε4 2.5
+
+Refit without the ε2/ε4 target (6 targets, 2 dof): chi2 = 6.34, sigma 0.596 (CV 65%), per-e4 x0.64, per-e2 x2.37
+  15% ages: ε2/ε3 94.6, ε2/ε4 78.7, ε3/ε3 63.0, ε3/ε4 49.6, ε4/ε4 41.3
+
+Check (not fitted): e4 carrier / noncarrier prevalence (Jansen: 2-3x)
+  age 50: 7.9x
+  age 60: 5.3x
+  age 70: 3.9x
+  age 80: 2.9x
+  age 90: 2.3x
+
+Sensitivity to the assumed e4 allele frequency:
+  e4 freq 0.10: sigma 0.514 (CV 55%), per-e4 clearance x0.41, per-e2 x1.77, chi2 29.05
+  e4 freq 0.20: sigma 0.569 (CV 62%), per-e4 clearance x0.45, per-e2 x1.55, chi2 26.34
+
+Direct simulation, 2000 people:
+  amyloid+ by 50:  9.8%
+  amyloid+ by 60: 16.1%
+  amyloid+ by 70: 23.4%
+  amyloid+ by 80: 30.9%
+  amyloid+ by 90: 42.8%
+  age-30 soluble Aβ42: median 0.104 nM, 95% range [0.020, 0.722] (36-fold)
+  ε2/ε2: n =   17, amyloid+ by 90  0.0%, 50% neuron loss by 90  0.0%
+  ε2/ε3: n =  267, amyloid+ by 90 16.9%, 50% neuron loss by 90 12.4%
+  ε2/ε4: n =   34, amyloid+ by 90 35.3%, 50% neuron loss by 90 29.4%
+  ε3/ε3: n = 1219, amyloid+ by 90 36.6%, 50% neuron loss by 90 29.4%
+  ε3/ε4: n =  419, amyloid+ by 90 74.9%, 50% neuron loss by 90 68.0%
+  ε4/ε4: n =   44, amyloid+ by 90 88.6%, 50% neuron loss by 90 86.4%
+
+saved C:\Users\corbi\PycharmProjects\BetaAmyloidModel\apoe_v2.png
