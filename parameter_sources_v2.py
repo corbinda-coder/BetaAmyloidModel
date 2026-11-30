@@ -26,6 +26,12 @@ REFERENCES = list(_V1_REFS) + [
     ('Bateman2012', '10.1056/NEJMoa1202753',
      'Bateman, R. J. et al. Clinical and biomarker changes in dominantly inherited Alzheimer’s disease. '
      'N. Engl. J. Med. 367, 795–804 (2012).'),
+    ('Jansen2015', '10.1001/jama.2015.4668',      # population target in population_v2.py
+     'Jansen, W. J. et al. Prevalence of cerebral amyloid pathology in persons without dementia: '
+     'a meta-analysis. JAMA 313, 1924–1938 (2015).'),
+    ('Shockley2018', '10.1093/bioinformatics/btx626',   # method, dream_v2.py
+     'Shockley, E. M., Vrugt, J. A. & Lopez, C. F. PyDREAM: high-dimensional parameter inference for '
+     'biological models in Python. Bioinformatics 34, 695–697 (2018).'),
 ]
 REF_NUM = {key: i + 1 for i, (key, _, _) in enumerate(REFERENCES)}
 

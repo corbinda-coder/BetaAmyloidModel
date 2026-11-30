@@ -1,0 +1,30 @@
+simulating 8775 grid points...
+grid (25, 27, 13), failed points: 0
+
+Model comparison (7 targets):
+mechanism     k    chi2  dof     AIC   ΔAIC    CV   parameters
+clearance     4   26.55    3   34.55   0.00   57%   mu 0.95, clearance per ε4 ×0.41, per ε2 ×1.69
+aggregation   4   38.60    3   46.60  12.05   58%   mu 1.05, f_enrich per ε4 ×3.48, per ε2 ×0.52
+both          6   26.56    1   38.56   4.01   57%   mu 0.95, clearance per ε4 ×0.41, per ε2 ×1.68, f_enrich per ε4 ×1.00, per ε2 ×1.00
+
+Age at 15% positive (Jansen):  ε4/ε4 ~40  ε2/ε4 ~50  ε3/ε4 ~55  ε3/ε3 ~65  ε2/ε3 ~95
+  clearance   ε4/ε4  35.3  ε2/ε4  56.6  ε3/ε4  44.2  ε3/ε3  69.0  ε2/ε3  88.8
+  aggregation ε4/ε4  39.3  ε2/ε4  56.5  ε3/ε4  42.7  ε3/ε3  72.0  ε2/ε3  85.2
+  both        ε4/ε4  35.2  ε2/ε4  56.2  ε3/ε4  44.1  ε3/ε3  68.8  ε2/ε3  88.6
+
+chi2 contributions:
+  clearance   overall 50 0.1, overall 90 0.1, ε4/ε4 2.5, ε2/ε4 4.8, ε3/ε4 13.0, ε3/ε3 1.8, ε2/ε3 4.2
+  aggregation overall 50 0.5, overall 90 0.3, ε4/ε4 0.1, ε2/ε4 4.7, ε3/ε4 16.9, ε3/ε3 5.4, ε2/ε3 10.7
+  both        overall 50 0.0, overall 90 0.2, ε4/ε4 2.6, ε2/ε4 4.3, ε3/ε4 13.3, ε3/ε3 1.6, ε2/ε3 4.5
+
+Check (not fitted): ε4 carrier / noncarrier prevalence ratio (Jansen 2-3x)
+  clearance   50: 7.7x  60: 5.2x  70: 3.9x  80: 2.9x  90: 2.3x
+  aggregation 50: 9.5x  60: 5.7x  70: 4.2x  80: 3.1x  90: 2.4x
+  both        50: 7.6x  60: 5.2x  70: 3.9x  80: 2.9x  90: 2.3x
+
+Prediction: young (age 30) soluble Aβ42, ε4/ε4 relative to ε3/ε3 (median person)
+  clearance    ×5.89  (clearance-driven; aggregation effects leave it ≈ unchanged)
+  aggregation  ×1.00  (clearance-driven; aggregation effects leave it ≈ unchanged)
+  both         ×5.93  (clearance-driven; aggregation effects leave it ≈ unchanged)
+
+saved C:\Users\corbi\PycharmProjects\BetaAmyloidModel\apoe_mechanism_v2.png

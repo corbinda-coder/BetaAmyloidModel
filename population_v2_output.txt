@@ -1,0 +1,20 @@
+Grid: 57% of (production, clearance) combinations positive by 90; positivity age explained by production/clearance ratio alone with residual SD 5.14 yr
+
+Fitted: mu = 0.813 (median clearance x2.25 vs reference individual), sigma = 0.683 (CV ≈ 77%)
+  amyloid+ at 50: model 10.0%, Jansen 10% [8%, 13%]
+  amyloid+ at 90: model 44.0%, Jansen 44% [37%, 51%]
+  (0.37% of draws fall outside the grid and are clamped to its edge)
+
+Direct simulation of 1000 people:
+  amyloid+ by 50: 10.3%    50% neuron loss by 50:  8.2%
+  amyloid+ by 60: 17.2%    50% neuron loss by 60: 14.5%
+  amyloid+ by 65: 20.7%    50% neuron loss by 65: 17.4%
+  amyloid+ by 70: 24.8%    50% neuron loss by 70: 20.8%
+  amyloid+ by 80: 31.7%    50% neuron loss by 80: 27.6%
+  amyloid+ by 90: 42.9%    50% neuron loss by 90: 36.4%
+  age at which 15% are amyloid+: 57.0  (Jansen: ~65 for APOE e3/e3, 55 for e3/e4)
+  among people positive by 90: median 4.3 yr from positivity to 50% neuron loss [IQR 3.0-5.2]
+  people with 50% neuron loss by 90 who were never amyloid+: 0
+  age-30 soluble Aβ42: median 0.106 nM, 95% range [0.015, 0.706]
+
+saved C:\Users\corbi\PycharmProjects\BetaAmyloidModel\population_v2.png
