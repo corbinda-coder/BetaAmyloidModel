@@ -1,0 +1,24 @@
+Readouts:
+  age_suvr_1p2               52.454
+  age_amyloid_pos            64.938
+  suvr_at_90                  2.404
+  age_50pct_neuron_loss      70.815
+  neuron_loss_at_90           0.847
+  loss_pos_plus10             0.600
+  suvr_pos_plus19             2.206
+  deposition_pos_plus10       0.052
+
+Trajectory:
+       SUVR  Ab_monomer  Ab_oligomer  Mg_act  Mg_sen  Cytokine  N_alive
+age                                                                    
+30.0  1.100       0.238        0.002   0.034   0.238     0.105    1.000
+40.0  1.114       0.267        0.005   0.053   0.227     0.121    0.982
+50.0  1.171       0.292        0.017   0.108   0.217     0.173    0.931
+60.0  1.351       0.285        0.049   0.197   0.197     0.256    0.776
+65.0  1.502       0.268        0.068   0.230   0.188     0.286    0.653
+70.0  1.681       0.249        0.084   0.251   0.181     0.305    0.521
+75.0  1.870       0.232        0.096   0.263   0.177     0.316    0.399
+80.0  2.057       0.218        0.105   0.269   0.175     0.321    0.296
+90.0  2.404       0.199        0.118   0.274   0.173     0.326    0.153
+
+Check (not fitted): soluble Aβ42 falls 33% from its peak by age 90 (CSF Aβ42 is ~30% lower in AD).

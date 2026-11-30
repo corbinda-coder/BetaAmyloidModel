@@ -1,0 +1,12 @@
+Saving history to file:  C:\Users\corbi\PycharmProjects\BetaAmyloidModel\dream_v2_out\amyloid_v2_DREAM_chain_history.npy
+Saving fitted crossover values:  [0.21426135600667245, 0.29794309589926915, 0.4877955480940584]  to file:  C:\Users\corbi\PycharmProjects\BetaAmyloidModel\dream_v2_out\amyloid_v2_DREAM_chain_adapted_crossoverprob.npy
+Saving fitted gamma level values:  [1.4705416128358317e-23, 2.769253196101931e-22, 0.6267593926147002, 0.3732406073853]  to file:  C:\Users\corbi\PycharmProjects\BetaAmyloidModel\dream_v2_out\amyloid_v2_DREAM_chain_adapted_gammalevelprob.npy
+Warning: start position provided but random_start set to True.  Overrode random_start value and starting walk at provided start position.
+batch 1: 3000 iterations/chain, acceptance 0.60, max logL -0.53, Gelman-Rubin [1.031 1.031 1.012 1.02 ]
+converged (all GR < 1.2)
+
+Posterior (second half of 5 chains, 7500 samples), log10 and value:
+  f_enrich  median 5102  95% CI [3851, 6593]  (LS fit 4974)
+  k_grow    median 3.538e-05  95% CI [2.295e-05, 4.815e-05]  (LS fit 3.771e-05)
+  P_scale   median 1807  95% CI [1415, 2304]  (LS fit 1812)
+  k_die     median 0.0002716  95% CI [0.0001561, 0.0004995]  (LS fit 0.000286)
